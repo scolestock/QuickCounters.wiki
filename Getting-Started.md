@@ -33,14 +33,16 @@ The process for using QuickCounters.net can be described in three easy steps…
 ```
 
 Each RequestType that you define will have a performance object (aka performance category) created that is named “Component:RequestType” (i.e. “SubmitPOWebService:SubmitPO”.) These performance objects will have the following eight performance counters defined for them:
-Requests Started
-Requests Executing
-Requests Completed
-Requests Failed
-Request Execution Time
-Requests/Sec
-Requests/Min
-Requests/Hour
+
+* Requests Started
+* Requests Executing
+* Requests Completed
+* Requests Failed
+* Request Execution Time
+* Requests/Sec
+* Requests/Min
+* Requests/Hour
+
 Each Component that you define will have a performance object defined for it named after the component, with a single counter called “Process UpTime” that reports how long the hosting process for your component has been running. This provides context for the Requests Started/Completed/Failed counters.
 
 **Step 2**
@@ -80,4 +82,7 @@ catch
     request.SetAbort();  
 }
 ```
+[Simplest Sample](https://github.com/scolestock/QuickCounters/wiki/Simplest-Sample)
+
 [Home](https://github.com/scolestock/QuickCounters/wiki)
+
