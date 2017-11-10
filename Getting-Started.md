@@ -84,5 +84,7 @@ catch
 ```
 [Simplest Sample](https://github.com/scolestock/QuickCounters/wiki/Simplest-Sample)
 
+[Motivation](https://github.com/scolestock/QuickCounters/wiki/Motivation)
+
 [Home](https://github.com/scolestock/QuickCounters/wiki)
 
