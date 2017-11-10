@@ -22,3 +22,45 @@ Use the viewer application to install the xml. As you interact with the console 
 </InstrumentedApplication>
 ```
 **Code:**
+```
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+using QuickCounters;
+
+namespace UserGroupDemo
+{
+   class Program
+   {
+      static void Main(string[] args)
+      {
+         while (true)
+         {
+            DoWork();
+         }
+      }
+
+      public static void DoWork()
+      {
+         RequestType request = RequestType.Attach("UserGroupDemoComponent",
+            "DoWork");
+
+         try
+         {
+            request.BeginRequest();
+            ConsoleKeyInfo keyInfo = Console.ReadKey();
+            if(keyInfo.KeyChar == 'c')
+               request.SetComplete();
+            else
+               throw(new Exception());
+         }
+         catch
+         {
+            request.SetAbort();       
+         }
+
+      }
+   }
+}
+```
