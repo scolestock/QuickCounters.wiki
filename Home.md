@@ -6,3 +6,5 @@ QuickCounters is a .NET library which makes it extremely easy to get the common,
 QuickCounters recognizes that the Windows Performance Counter technology that has been with us since the early days of the Windows NT lineage is often still the best choice for providing (and consuming) detailed performance metrics. 
 
 QuickCounters also recognizes that for any given service request (whether you are dealing with general .net components, web services, .net remoting interfaces, Enterprise Services components, BizTalk orchestrations, etc.) there are several metrics which turn out to be interesting for performance testing, operational health analysis, and historical trending. The idea with QuickCounters is to raise the level of abstraction from that of an individual performance counter up to the request itself, using a simple API.
+
+[Motivation](https://github.com/scolestock/QuickCounters/wiki/Motivation)
