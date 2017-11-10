@@ -8,15 +8,11 @@ However, the .NET abstractions around performance counters still leave a fair am
 
 Moreover, when you look at the set of performance counters exposed by applications such as ASP, ASP.NET, SQL Server, BizTalk etc. you find a common pattern. For a given type of “request” flowing into the system, you often find counters for metrics like:
 
-*Requests Executing
-
-*Total Requests
-
-*Failed Requests
-
-*Request Execution Time
-
-*Requests/second
+* Requests Executing
+* Total Requests
+* Failed Requests
+* Request Execution Time
+* Requests/second
 
 All of these numbers can be interesting at various points in a performance testing or operational monitoring scenario – but each of them requires coding to implement. Again, the idea with QuickCounters is to raise the level of abstraction from that of an individual performance counter up to the request itself, using a simple API.
 
