@@ -4,4 +4,21 @@ Use the viewer application to install the xml. As you interact with the console 
 
 **Xml:**
 
+```
+<?xml version="1.0" encoding="utf-8" ?>
+<InstrumentedApplication>
+	<Name>UserGroupDemo</Name>
+	<Description></Description>
+	<Component>
+		<Name>UserGroupDemoComponent</Name>
+		<Description></Description>
+		<RequestTypes>
+			<RequestType>
+				<Name>DoWork</Name>
+				<Description></Description>
+			</RequestType>
+		</RequestTypes>
+	</Component>
+</InstrumentedApplication>
+```
 **Code:**
