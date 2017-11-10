@@ -1,3 +1,5 @@
+
+***
 QuickCounters.net is a shared source library for managing the rapid creation of custom Windows performance counters for use in performance tests and operational monitoring. 
 
 The idea is to provide an API that simplifies the process of gathering a large number of statistics for each “request” in your system, whether coarse or fine-grained – and to deal easily with the deployment task.
@@ -55,7 +57,7 @@ After deploying this XML file using QuickCounters.net, the “report” view wit
 
 Once you have a RequestType instance, call the “BeginRequest” method, followed by “SetComplete” or “SetAbort” depending on whether your requests ends successfully or fails. (If you are starting or ending more than one request simultaneously, you can pass an integer.)
 
-
+```
 RequestType request = RequestType.Attach("SubmitPOWebService","SubmitPO”,true);
 
 Request.BeginRequest();  
@@ -70,3 +72,4 @@ catch
 {  
     request.SetAbort();  
 }
+```
