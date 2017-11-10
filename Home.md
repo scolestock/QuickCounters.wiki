@@ -10,3 +10,5 @@ QuickCounters also recognizes that for any given service request (whether you ar
 [Motivation](https://github.com/scolestock/QuickCounters/wiki/Motivation)
 
 [Getting Started](https://github.com/scolestock/QuickCounters/wiki/Getting-Started)
+
+[Simplest Sample](https://github.com/scolestock/QuickCounters/wiki/Simplest-Sample)
