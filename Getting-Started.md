@@ -61,12 +61,12 @@ RequestType request = RequestType.Attach("SubmitPOWebService","SubmitPO”,true)
 Request.BeginRequest();  
 try  
 {  
-   // Real work occurs here  
-   // …  
-   //  
-   request.SetComplete();  
+    // Real work occurs here  
+    // …  
+    //  
+    request.SetComplete();  
 }  
 catch  
 {  
-   request.SetAbort();  
+    request.SetAbort();  
 }
