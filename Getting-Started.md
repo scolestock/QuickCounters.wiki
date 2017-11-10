@@ -54,6 +54,8 @@ After deploying this XML file using QuickCounters.net, the “report” view wit
 (If you are doing BizTalk work, you can pass the orchestration identifier to “Attach” as well, via YourOrchName(Microsoft.XLANGs.BaseTypes.InstanceId). This causes orchestration dehydration and suspension to be tracked, which is important since you might finish execution on a different server than where you began.)
 
 Once you have a RequestType instance, call the “BeginRequest” method, followed by “SetComplete” or “SetAbort” depending on whether your requests ends successfully or fails. (If you are starting or ending more than one request simultaneously, you can pass an integer.)
+
+
 RequestType request = RequestType.Attach("SubmitPOWebService","SubmitPO”,true);
 
 Request.BeginRequest();
