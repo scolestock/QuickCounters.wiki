@@ -8,7 +8,7 @@ The process for using QuickCounters.net can be described in three easy steps…
 
 **Step 1**
 
-Create an XML file that describes the portions of your application you wish to instrument. Define a “Component” for each logically separate area of your application (you may just have one component defined for the typical web service or orchestration.) Components should (ideally) not span across process boundaries. Within each Component, define “RequestTypes” for each area of your Component that you would like to measure. The InstrumentedApplication.xsd schema describes this file, but a simple example is enough to get the idea:
+*Create an XML file* that describes the portions of your application you wish to instrument. Define a “Component” for each logically separate area of your application (you may just have one component defined for the typical web service or orchestration.) Components should (ideally) not span across process boundaries. Within each Component, define “RequestTypes” for each area of your Component that you would like to measure. The InstrumentedApplication.xsd schema describes this file, but a simple example is enough to get the idea:
 <?xml version="1.0" encoding="utf-8" ?>
 <InstrumentedApplication>
    <Name>POApplication</Name>
