@@ -1,0 +1,7 @@
+The simplest sample for QuickCounters might look as follows. Every press of the 'c' key will cause a request to SetComplete; other keys will cause SetAbort.
+
+Use the viewer application to install the xml. As you interact with the console app, you will be able to observe one request always "executing", in addition to how many requests have started, completed, and failed. You will also see execution time (time before you hit a key) and per second, per minute, per hour metrics. If you press and hold a key, you can see the appropriate slopes and spikes in perfmon.
+
+**Xml:**
+
+**Code:**
