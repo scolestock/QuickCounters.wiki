@@ -7,11 +7,13 @@ Updating performance counters at run time is an extremely light-weight operation
 However, the .NET abstractions around performance counters still leave a fair amount of work to do. You have to define what you want to measure, and manage a PerformanceCounter instance for each measurement. That PerformanceCounter instance has to be interacted with at the appropriate time in your code, and an installation strategy has to be included with your deployment (since the set of all performance counters available on a system is defined in the registry - and for .NET, modified via the PerformanceCounterInstaller class.)
 
 Moreover, when you look at the set of performance counters exposed by applications such as ASP, ASP.NET, SQL Server, BizTalk etc. you find a common pattern. For a given type of “request” flowing into the system, you often find counters for metrics like:
-Requests Executing
-Total Requests
-Failed Requests
-Request Execution Time
-Requests/second
+
+*Requests Executing
+*Total Requests
+*Failed Requests
+*Request Execution Time
+*Requests/second
+
 All of these numbers can be interesting at various points in a performance testing or operational monitoring scenario – but each of them requires coding to implement. Again, the idea with QuickCounters is to raise the level of abstraction from that of an individual performance counter up to the request itself, using a simple API.
 
 [Home](https://github.com/scolestock/QuickCounters/wiki)
