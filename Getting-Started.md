@@ -73,3 +73,4 @@ catch
     request.SetAbort();  
 }
 ```
+[Home](https://github.com/scolestock/QuickCounters/wiki)
