@@ -46,6 +46,7 @@ where POApplication.Perf.xml is the name of the XML file described above. The in
 
 After deploying this XML file using QuickCounters.net, the “report” view within perfmon when viewing these counters would look as follows:
 
+![](https://github.com/scolestock/QuickCounters/blob/master/Wiki/perfview1.jpg)
 Perfview1.jpg
 
 3) Within your code, use the static “Attach” method on the RequestType class as a factory method to create RequestType instances. (These RequestType instances can be short or long lived – the implementation relies on a caching mechanism for the underlying PerformanceCounter classes. However, instances should not be shared across threads.) The “Attach” method takes the name of the Component and the name of the RequestType as string parameters. 
