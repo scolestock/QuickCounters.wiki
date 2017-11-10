@@ -8,7 +8,7 @@ The process for using QuickCounters.net can be described in three easy steps…
 
 **Step 1**
 
-*Create an XML file* that describes the portions of your application you wish to instrument. Define a “Component” for each logically separate area of your application (you may just have one component defined for the typical web service or orchestration.) Components should (ideally) not span across process boundaries. Within each Component, define “RequestTypes” for each area of your Component that you would like to measure. The InstrumentedApplication.xsd schema describes this file, but a simple example is enough to get the idea:
+**Create an XML file** that describes the portions of your application you wish to instrument. Define a “Component” for each logically separate area of your application (you may just have one component defined for the typical web service or orchestration.) Components should (ideally) not span across process boundaries. Within each Component, define “RequestTypes” for each area of your Component that you would like to measure. The InstrumentedApplication.xsd schema describes this file, but a simple example is enough to get the idea:
 <?xml version="1.0" encoding="utf-8" ?>
 <InstrumentedApplication>
    <Name>POApplication</Name>
@@ -43,7 +43,7 @@ Each Component that you define will have a performance object defined for it nam
 
 **Step 2**
 
-Deploy this XML file using QuickCounters.net. The QuickCounters.net.dll assembly contains an “installer” class that can be used with “installutil.exe” (or called via an MSI custom action.) InstallUtil is appropriate while developing, whereas an MSI is appropriate when deploying to a server environment.
+**Deploy this XML file** using QuickCounters.net. The QuickCounters.net.dll assembly contains an “installer” class that can be used with “installutil.exe” (or called via an MSI custom action.) InstallUtil is appropriate while developing, whereas an MSI is appropriate when deploying to a server environment.
 
 A developer would execute:
 installutil /quickctrconfig=c:\temp\POApplication.Perf.xml QuickCounters.net.dll
@@ -56,7 +56,7 @@ After deploying this XML file using QuickCounters.net, the “report” view wit
 
 **Step 3**
 
-Within your code, use the static “Attach” method on the RequestType class as a factory method to create RequestType instances. (These RequestType instances can be short or long lived – the implementation relies on a caching mechanism for the underlying PerformanceCounter classes. However, instances should not be shared across threads.) The “Attach” method takes the name of the Component and the name of the RequestType as string parameters. 
+**Within your code, use the static “Attach” method on the RequestType class** as a factory method to create RequestType instances. (These RequestType instances can be short or long lived – the implementation relies on a caching mechanism for the underlying PerformanceCounter classes. However, instances should not be shared across threads.) The “Attach” method takes the name of the Component and the name of the RequestType as string parameters. 
 
 (If you are doing BizTalk work, you can pass the orchestration identifier to “Attach” as well, via YourOrchName(Microsoft.XLANGs.BaseTypes.InstanceId). This causes orchestration dehydration and suspension to be tracked, which is important since you might finish execution on a different server than where you began.)
 
