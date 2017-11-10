@@ -16,6 +16,7 @@ Moreover, when you look at the set of performance counters exposed by applicatio
 
 All of these numbers can be interesting at various points in a performance testing or operational monitoring scenario – but each of them requires coding to implement. Again, the idea with QuickCounters is to raise the level of abstraction from that of an individual performance counter up to the request itself, using a simple API.
 
+[Getting Started](https://github.com/scolestock/QuickCounters/wiki/Getting-Started)
+
 [Home](https://github.com/scolestock/QuickCounters/wiki)
 
-[Getting Started](https://github.com/scolestock/QuickCounters/wiki/Getting-Started)
